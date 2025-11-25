@@ -1,0 +1,5 @@
+Date,Commodity,Type,Z_Score,Potential_Cause,Severity,Recommendation
+2022-05-01,Gas (Mcf),Price,3.7584848734015117,Market/Operational Event,Medium,Monitor trend
+2022-06-01,Gas (Mcf),Price,3.3983303051262834,Market/Operational Event,Medium,Monitor trend
+2022-08-01,Gas (Mcf),Price,4.287691585969192,Data Quality Issue (Extreme Outlier),Critical,Verify data accuracy
+2022-09-01,Gas (Mcf),Price,3.6849839411004437,Market/Operational Event,Medium,Monitor trend

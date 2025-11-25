@@ -1,0 +1,46 @@
+Disposition_Description,Disposition_Category,Commodity,Total_Volume,Record_Count,Avg_Volume
+Transferred to Facility,Transfers,Gas (Mcf),29668259238,17349,1710084.6871865813
+Sales-Royalty Due-MEASURED,Sales,Gas (Mcf),12783398822,31041,411823.03476047807
+Sales-Royalty Due-MEASURED,Sales,Oil (Bbl),5332578711,2775,1921649.9859459458
+Produced into Inventory Prior to Sales,Sales,Oil (Bbl),4690495048,30519,153690.980962679
+Sales-Non-Hydrocarbon Gas,Sales,Gas (Mcf),2951838075,847,3485050.8559622196
+Used on L/A-Native Production Only,Operational Use,Gas (Mcf),1900213183,26131,72718.73188932685
+Sales-Royalty Not Due-MEASURED,Sales,Gas (Mcf),1676110371,1348,1243405.3197329377
+Injected on L/A,Other,Gas (Mcf),1366124488,2195,622380.1767653759
+Sales-Buy-Back-Measured-Royalty Not Due,Sales,Gas (Mcf),1334022108,1821,732576.665568369
+Sales-Royalty Not Due-MEASURED,Sales,Oil (Bbl),1196820582,264,4533411.295454546
+Transferred to Facility-Returned to L/A,Transfers,Gas (Mcf),759788600,1495,508219.7993311037
+Flared Oil Well Gas - Royalty Not Due,Flaring/Venting,Gas (Mcf),356079649,8687,40989.94462990676
+Buy-Back-Used on L/A,Operational Use,Gas (Mcf),155291359,2979,52128.68714333669
+"Sales-Royalty Not Due, Recovered Injection-MEASURED",Sales,Gas (Mcf),119447925,352,339340.6960227273
+Flared Gas - Royalty Due,Flaring/Venting,Gas (Mcf),67002419,2843,23567.505803728454
+Flared Oil Well Gas - Royalty Due,Flaring/Venting,Gas (Mcf),47175388,2419,19502.020669698224
+Sales-Royalty Due-Not Measured,Sales,Gas (Mcf),31071152,1726,18001.826187717266
+Differences/Adjustments,Other,Gas (Mcf),30661126,3029,10122.524265434136
+Spilled and/or Lost-Avoidable-Royalty Due,Other,Gas (Mcf),30230538,1183,25554.13186813187
+Flared Gas Well Gas - Royalty Not Due,Flaring/Venting,Gas (Mcf),28213008,4390,6426.653302961276
+Vented Oil Well Gas - Royalty Not Due,Flaring/Venting,Gas (Mcf),23170382,4238,5467.291647003303
+Vented Gas Well Gas - Royalty Not Due,Flaring/Venting,Gas (Mcf),14168710,3635,3897.856946354883
+Pipeline Drip/Retrograde Scrubber Production,Other,Oil (Bbl),12364333,3278,3771.9136668700426
+Buy-Back-Used on L/A,Operational Use,Oil (Bbl),10277535,147,69915.20408163265
+Spilled and/or Lost-Unavoidable-Royalty Not Due,Other,Gas (Mcf),8420210,751,11211.997336884155
+Condensate Sales-Royalty Due-MEASURED,Sales,Oil (Bbl),4772992,374,12762.010695187166
+Flared Gas Well Gas - Royalty Due,Flaring/Venting,Gas (Mcf),3566163,553,6448.7576853526225
+Sales-Royalty Due-Not Measured,Sales,Oil (Bbl),1828639,1971,927.7721968543887
+Sales-Buy-Back-Measured-Royalty Not Due,Sales,Oil (Bbl),993018,122,8139.491803278688
+Vented Oil Well Gas - Royalty Due,Flaring/Venting,Gas (Mcf),457329,432,1058.6319444444443
+Vented Gas - Royalty Due,Flaring/Venting,Gas (Mcf),299097,376,795.4707446808511
+Waste Oil/Slop Oil,Other,Oil (Bbl),189410,644,294.1149068322981
+Sales-Royalty Not Due-FMP Not Assigned,Sales,Oil (Bbl),156231,39,4005.923076923077
+Theft,Other,Gas (Mcf),76437,4,19109.25
+Differences/Adjustments,Other,Oil (Bbl),59064,644,91.71428571428571
+Vented Gas Well Gas - Royalty Due,Flaring/Venting,Gas (Mcf),34118,285,119.71228070175438
+Spilled and/or Lost-Unavoidable-Royalty Not Due,Other,Oil (Bbl),19481,55,354.2
+"Sales-Royalty Not Due, Recovered Injection-MEASURED",Sales,Oil (Bbl),15742,120,131.18333333333334
+Spilled and/or Lost-Avoidable-Royalty Due,Other,Oil (Bbl),5716,24,238.16666666666666
+Load Oil,Other,Oil (Bbl),2998,88,34.06818181818182
+Sales-Royalty Not Due-FMP Not Assigned,Sales,Gas (Mcf),1254,1,1254.0
+Transferred to Facility,Transfers,Oil (Bbl),913,13,70.23076923076923
+Used on L/A-Native Production Only,Operational Use,Oil (Bbl),491,46,10.673913043478262
+Injected on L/A,Other,Oil (Bbl),225,1,225.0
+Theft,Other,Oil (Bbl),22,2,11.0

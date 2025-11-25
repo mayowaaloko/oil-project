@@ -1,0 +1,4 @@
+Dataset,Records,Oil_Records,Gas_Records,Use_Case
+Sales,73320,36184,37136,"Price-production analysis, revenue forecasting"
+Operational,161236,41126,120110,"Field operations, disposition patterns"
+Complete,470830,235415,235415,Comprehensive analysis with all records

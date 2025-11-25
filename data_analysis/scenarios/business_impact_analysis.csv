@@ -1,0 +1,4 @@
+Scenario,Probability,Oil_Impact,Gas_Impact,Baker_Hughes_Services_Impact,Strategic_Response
+Oil Price Crash ($40/bbl),Medium (15-20%),-4.3% production decline,-1.3% decline (associated gas),"Drilling rig demand ↓, Maintenance services ↑","Focus on cost-reduction services, efficiency tech, offshore maintains"
+Oil Price Surge ($100/bbl),Low-Medium (10-15%),2.7% production increase,0.8% increase (associated gas),"All services surge, pricing power improves","Maximize onshore capacity, pressure pumping, horizontal drilling"
+Offshore Decline (Energy Transition),High (30-40% over 5-10 years),-14.5% production decline,-1.6% decline,"Subsea/offshore services ↓↓, onshore shifts","Diversify to renewables, digital transformation, workforce reallocation"

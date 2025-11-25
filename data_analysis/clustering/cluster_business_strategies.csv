@@ -1,0 +1,4 @@
+Cluster_ID,Cluster_Name,States,Production_Share,Avg_YoY_Growth,Volatility,Service_Strategy,Service_Focus,Investment_Priority
+0,Major Growth Stable,"AK, CA, ND, UT, WY",15.856226074781024,5.832135120280141,2.498689964879591,High Priority - Full Service Portfolio,"Horizontal drilling, pressure pumping, completion services",High
+1,Major Growth Stable,"NM, Offshore",68.72130257267915,5.5856752544657065,2.6717408819234434,High Priority - Full Service Portfolio,"Horizontal drilling, pressure pumping, completion services",High
+2,Major Growth Volatile,"CO, LA, TX",15.42247135253983,5.257271261718741,4.604610211122233,High Priority - Full Service Portfolio,"Horizontal drilling, pressure pumping, completion services",High

@@ -1,0 +1,24 @@
+Feature_Category,Feature_Name,Use_Case
+Temporal,Year,"Seasonality, trend analysis"
+Temporal,Month,Seasonality
+Temporal,Quarter,Quarterly reporting
+Temporal,Month_Name,Visualization
+Temporal,Year_Month,Grouping/aggregation
+Temporal,Days_in_Month,Volume normalization
+Temporal,Months_Since_Start,Time series modeling
+Price_Lagged,Price_Lag_1M,Short-term price impact
+Price_Lagged,Price_Lag_3M,Quarterly planning response
+Price_Lagged,Price_Lag_6M,Semi-annual response
+Price_Lagged,Price_Lag_12M,Annual planning cycle
+Price_Trend,Price_MA_3M,Short-term trend
+Price_Trend,Price_MA_6M,Medium-term trend
+Price_Trend,Price_MA_12M,Long-term trend
+Price_Volatility,Price_Volatility_6M,Market uncertainty
+Price_Momentum,Price_Change_3M,Price direction indicator
+Production_Value,Production_Value_USD,Revenue calculation
+Production_Value,Volume_Per_Day,Daily production rate
+Production_Value,Value_Per_Day_USD,Daily revenue
+Production_Transform,Log_Volume,Statistical modeling
+Aggregate,Total_Monthly_Volume,Market share analysis
+Growth,Volume_YoY_Growth,Growth rate tracking
+Geographic,Regional_Production_Share,Geographic distribution

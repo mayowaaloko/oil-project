@@ -1,0 +1,18 @@
+Chart_Number,Filename,Title,EDA_Section,Use_In_Report
+1,01_production_trends.png,Production Trends Over Time,Temporal Analysis,Yes - Key finding
+2,02_price_production_correlation.png,Price-Production Correlation,Price-Production Dynamics,Yes - Key finding
+3,03_geographic_distribution.png,Geographic Distribution,Geographic Analysis,Yes - Key finding
+4,04_seasonal_patterns.png,Seasonal Patterns,Temporal Analysis,Yes - Supporting
+5,05_annual_growth_rates.png,Annual Growth Rates,Temporal Analysis,Yes - Key finding
+6,06_onshore_offshore_comparison.png,Onshore vs Offshore Comparison,Geographic Analysis,Yes - Key finding
+7,07_covid_impact_analysis.png,COVID-19 Impact Analysis,Special Analysis,Yes - Key finding
+8,08_measurement_quality.png,Measurement Quality by Region,Operational Patterns,Yes - Supporting
+9,09_disposition_breakdown.png,Disposition Breakdown,Operational Patterns,Yes - Supporting
+10,10_production_value_heatmap.png,Production Value Heatmap,Geographic + Value Analysis,Yes - Supporting
+11,11_executive_dashboard.png,Executive Summary Dashboard,Executive Summary,Yes - Executive Summary
+12,12_lagged_price_correlation.png,Lagged Price Correlation,Price-Production Dynamics,Yes - Key finding
+13,13_price_regime_analysis.png,Price Regime Analysis,Price-Production Dynamics,Yes - Key finding
+14,14_offshore_regions_breakdown.png,Offshore Regions Breakdown,Geographic Analysis,Yes - Supporting
+15,15_land_ownership_class.png,Land Ownership Class,Geographic Analysis,Yes - Supporting
+16,16_flaring_venting_trends.png,Flaring & Venting Trends,Operational Patterns,Yes - Key finding
+17,17_price_elasticity_analysis.png,Price Elasticity Analysis,Price-Production Dynamics,Yes - Key finding
